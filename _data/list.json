@@ -41569,5 +41569,24 @@
 		"tbr": "n/a",
 		"image": "https://homelibrary.next52books.com/assets/shelves/12-D.png",
 		"location": "homelibrary"
+	},
+	{
+		"bookshelf": 3310,
+		"No": 2310,
+		"title": "Gercek Adim Elisabeth",
+		"publisher": "Medusa Yayinlari",
+		"author": "Adele Yon",
+		"lang": "Turkce",
+		"page": 304,
+		"year": "2026",
+		"notes": "2-A",
+		"note": "add a photo!",
+		"status": "UnRead",
+		"newstatus": "n/a",
+		"categories": "PsychologyMentalLife",
+		"reread": "n/a",
+		"tbr": "n/a",
+		"image": "https://homelibrary.next52books.com/assets/shelves/2-A.png",
+		"location": "homelibrary"
 	}
 ]
