@@ -41816,5 +41816,24 @@
 		"tbr": "n/a",
 		"image": "https://homelibrary.next52books.com/assets/shelves/5-A.png",
 		"location": "homelibrary"
+	},
+	{
+		"bookshelf": 3323,
+		"No": 2323,
+		"title": "Seks Robotlari ve Vegan Et - Dogum, Yemek, Seks ve Olumun Sinirlarinda Maceralar",
+		"publisher": "Okuyan Us Yayincilik",
+		"author": "Jenny Kleeman",
+		"lang": "Turkce",
+		"page": 440,
+		"year": "2026",
+		"notes": "6-A",
+		"note": "add a photo!",
+		"status": "UnRead",
+		"newstatus": "n/a",
+		"categories": "TechnologyTheDigitalWorld",
+		"reread": "n/a",
+		"tbr": "n/a",
+		"image": "https://homelibrary.next52books.com/assets/shelves/6-A.png",
+		"location": "homelibrary"
 	}
 ]
