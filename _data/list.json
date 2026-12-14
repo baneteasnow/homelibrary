@@ -41835,5 +41835,43 @@
 		"tbr": "n/a",
 		"image": "https://homelibrary.next52books.com/assets/shelves/6-A.png",
 		"location": "homelibrary"
-	}
+	},
+{
+	"bookshelf": 3324,
+	"No": 2324,
+	"title": "",
+	"publisher": "Okuyan Us Yayincilik",
+	"author": "Jenny Kleeman",
+	"lang": "Turkce",
+	"page": 440,
+	"year": "2026",
+	"notes": "6-A",
+	"note": "add a photo!",
+	"status": "UnRead",
+	"newstatus": "n/a",
+	"categories": "TechnologyTheDigitalWorld",
+	"reread": "n/a",
+	"tbr": "n/a",
+	"image": "https://homelibrary.next52books.com/assets/shelves/6-A.png",
+	"location": "homelibrary"
+},
+{
+	"bookshelf": 3325,
+	"No": 2325,
+	"title": "",
+	"publisher": "Okuyan Us Yayincilik",
+	"author": "Jenny Kleeman",
+	"lang": "Turkce",
+	"page": 440,
+	"year": "2026",
+	"notes": "6-A",
+	"note": "add a photo!",
+	"status": "UnRead",
+	"newstatus": "n/a",
+	"categories": "TechnologyTheDigitalWorld",
+	"reread": "n/a",
+	"tbr": "n/a",
+	"image": "https://homelibrary.next52books.com/assets/shelves/6-A.png",
+	"location": "homelibrary"
+}
 ]
