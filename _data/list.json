@@ -41854,5 +41854,24 @@
 	"tbr": "n/a",
 	"image": "https://homelibrary.next52books.com/assets/shelves/7-A.png",
 	"location": "homelibrary"
+},
+{
+	"bookshelf": 3325,
+	"No": 2325,
+	"title": "Namevcut - Uzak Dogu’nun Kultur ve Felsefesine Dair",
+	"publisher": "Ketebe Yayinevi",
+	"author": "Byung-Chul Han",
+	"lang": "Turkce",
+	"page": 126,
+	"year": "2026",
+	"notes": "7-A",
+	"note": "add a photo!",
+	"status": "UnRead",
+	"newstatus": "n/a",
+	"categories": "PhilosophyMeaning",
+	"reread": "n/a",
+	"tbr": "n/a",
+	"image": "https://homelibrary.next52books.com/assets/shelves/7-A.png",
+	"location": "homelibrary"
 }
 ]
